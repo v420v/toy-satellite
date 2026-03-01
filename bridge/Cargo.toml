@@ -1,0 +1,11 @@
+[package]
+name = "ground_bridge"
+version = "0.1.0"
+edition = "2021"
+description = "TCP bridge: ground station UART2 (12346) <-> satellite UART2 (12347)"
+
+[[bin]]
+name = "ground_bridge"
+path = "src/main.rs"
+
+[dependencies]

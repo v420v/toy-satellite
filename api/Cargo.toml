@@ -1,0 +1,22 @@
+[package]
+name = "satcom-api"
+version = "0.1.0"
+edition = "2021"
+description = "REST API: 地上局へ TC 送信・TM 取得（C ground_client を FFI で呼び出し）"
+
+[[bin]]
+name = "satcom-api"
+path = "src/main.rs"
+
+[dependencies]
+axum = { version = "0.7", features = ["json"] }
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tower-http = { version = "0.5", features = ["cors"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+libc = "0.2"
+
+[build-dependencies]
+cc = "1.0"

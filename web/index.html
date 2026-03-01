@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GROUND STATION CONSOLE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="window">
+    <div class="title-bar">
+      <span>GROUND STATION CONSOLE</span>
+      <span class="clock" id="clock" aria-live="polite"></span>
+    </div>
+    <div class="client">
+      <div class="app-header">
+        <h1>操作</h1>
+      </div>
+      <div class="panel">
+        <button type="button" class="btn" id="btn-health">HEALTH</button>
+        <button type="button" class="btn" id="btn-hk">HK 取得</button>
+      </div>
+      <div class="group">
+        <div class="log-label">LOG (最新20件)</div>
+        <div id="log"></div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

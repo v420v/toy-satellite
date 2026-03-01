@@ -1,0 +1,139 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 2rem;
+  font-family: "MS Gothic", "MS PGothic", "Segoe UI", sans-serif;
+  font-size: 12px;
+  background: #008080;
+  color: #000;
+  min-height: 100vh;
+}
+.window {
+  max-width: 1200px;
+  margin: 0 auto;
+  border: 2px solid;
+  border-color: #dfdfdf #808080 #808080 #dfdfdf;
+  box-shadow: 2px 2px 0 #000;
+  background: #c0c0c0;
+}
+.title-bar {
+  background: linear-gradient(90deg, #000080 0%, #1084d0 100%);
+  color: #fff;
+  padding: 2px 4px 3px 6px;
+  font-weight: bold;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 20px;
+}
+.title-bar .clock {
+  font-weight: normal;
+  font-size: 11px;
+  opacity: 0.95;
+}
+.client {
+  padding: 12px;
+  margin: 2px;
+  border: 1px solid;
+  border-color: #808080 #fff #fff #808080;
+  background: #fff;
+}
+.app-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #c0c0c0;
+}
+h1 {
+  margin: 0;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+}
+.panel {
+  margin-bottom: 10px;
+}
+.btn {
+  font-family: inherit;
+  font-size: 11px;
+  padding: 2px 12px;
+  margin-right: 4px;
+  margin-bottom: 4px;
+  background: #c0c0c0;
+  color: #000;
+  border: 1px solid;
+  border-color: #fff #808080 #808080 #fff;
+  cursor: pointer;
+  min-height: 22px;
+}
+.btn:hover {
+  background: #d4d4d4;
+}
+.btn:active {
+  border-color: #808080 #fff #fff #808080;
+  padding: 3px 11px 1px 13px;
+}
+.btn:disabled {
+  color: #808080;
+  cursor: default;
+  border-color: #808080 #c0c0c0 #c0c0c0 #808080;
+}
+.group {
+  border: 1px solid;
+  border-color: #808080 #fff #fff #808080;
+  padding: 8px;
+  margin-top: 6px;
+  background: #fff;
+}
+.log-label {
+  font-size: 11px;
+  color: #000;
+  margin-bottom: 4px;
+  font-weight: bold;
+}
+#log {
+  border: 1px solid;
+  border-color: #808080 #fff #fff #808080;
+  background: #fff;
+  padding: 6px;
+  min-height: 20vh;
+  max-height: 80vh;
+  overflow-y: auto;
+  overflow-x: auto;
+  font-size: 11px;
+  font-family: "Consolas", "Courier New", monospace;
+}
+#log:empty::before {
+  content: "（ログなし）";
+  color: #808080;
+}
+.log-entry {
+  border-left: 3px solid #808080;
+  padding-left: 6px;
+  margin-bottom: 4px;
+  cursor: pointer;
+}
+.log-entry.ok { border-left-color: #000080; }
+.log-entry.err { border-left-color: #800000; }
+.log-entry .log-line {
+  white-space: nowrap;
+  overflow-x: auto;
+  padding: 1px 0;
+}
+.log-entry .ts { color: #808080; font-size: 10px; margin-right: 6px; }
+.log-entry .log-pretty {
+  display: none;
+  white-space: pre-wrap;
+  word-break: break-all;
+  margin-top: 4px;
+  padding: 6px;
+  background: #f0f0f0;
+  border: 1px solid #808080;
+  font-size: 10px;
+}
+.log-entry.expanded .log-pretty { display: block; }
